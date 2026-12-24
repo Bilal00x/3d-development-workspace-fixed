@@ -1,0 +1,20 @@
+{
+  "name": "SceneHub — 3D asset workspace",
+  "short_name": "SceneHub",
+  "description": "Import, preview, manage and export 3D assets for animation and game development.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#020617",
+  "theme_color": "#4f46e5",
+  "categories": ["productivity", "graphics", "games"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
